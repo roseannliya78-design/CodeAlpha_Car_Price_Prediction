@@ -93,9 +93,7 @@ CodeAlpha_Car_Price_Prediction/
 ├── Car_Price_Prediction.ipynb
 ├── README.md
 ├── requirements.txt
-├── Clean_Car_Data.csv
 ├── Car_Price_Prediction_Model.pkl
-└── screenshots/
 ```
 
 ---
